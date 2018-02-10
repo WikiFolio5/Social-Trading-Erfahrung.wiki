@@ -1,5 +1,4 @@
-`<iframe width="1280" height="694" src="https://www.youtube.com/embed/WrD5OidXqCg" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-
+`
 <h1>Social Trading Tricks You Must Know</h1>
 
 <p>Etoro is the worlds largest social buying and selling network founded in 2007 and with near 2 million members within the Openbook network.</p><img class='aligncenter' style='display: block;margin-left:auto;margin-right:auto;' src="http://socialtradingguru.com/images/copy-trading-mirror-trading.jpg" width="606" />
